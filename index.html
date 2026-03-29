@@ -1,0 +1,1921 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LuxeStay Hotel & Cuisine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Jost:wght@200;300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- CURSOR -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- LOADER -->
+    <div id="loader">
+      <div class="loader-logo">LuxeStay</div>
+      <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+    </div>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#about" onclick="closeMobileNav()">About</a>
+      <a href="#rooms" onclick="closeMobileNav()">Rooms</a>
+      <a href="#dining" onclick="closeMobileNav()">Dining</a>
+      <a href="#offers" onclick="closeMobileNav()">Offers</a>
+      <a href="#gallery" onclick="closeMobileNav()">Gallery</a>
+      <a href="#booking" onclick="closeMobileNav()">Book Now</a>
+    </div>
+
+    <!-- HEADER -->
+    <header id="header">
+      <div class="nav-inner">
+        <a href="#" class="logo">LuxeStay<span>Hotel & Cuisine</span></a>
+        <nav>
+          <a href="#about">About</a>
+          <a href="#rooms">Rooms</a>
+          <a href="#dining">Dining</a>
+          <a href="#offers">Offers</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#booking" class="nav-book">Book Now</a>
+        </nav>
+        <div class="hamburger" id="hamburger" onclick="toggleMobileNav()">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-video-wrap">
+        <video autoplay muted loop playsinline>
+          <source
+            src="/assets/videos/hero-hotel-room.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <!-- Fallback gradient if video fails -->
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Est. 2012 · Award Winning Hospitality</p>
+        <h1 class="hero-title">Where Luxury<br /><em>Meets Taste</em></h1>
+        <p class="hero-sub">
+          Unparalleled accommodation & world-class cuisine in the heart of the
+          city
+        </p>
+        <div class="hero-btns">
+          <a href="#booking" class="btn-primary">Reserve a Stay</a>
+          <a href="#about" class="btn-outline">Discover More</a>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <div class="scroll-line"></div>
+        Scroll
+      </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <div class="stats-bar">
+      <div class="stats-inner">
+        <div class="stat-item">
+          <div class="stat-num" data-count="247">0</div>
+          <div class="stat-label">Luxury Rooms</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-count="12">0</div>
+          <div class="stat-label">Awards Won</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-count="5">0</div>
+          <div class="stat-label">Star Rating</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-count="98">0</div>
+          <div class="stat-label">% Guest Satisfaction</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="about-grid">
+        <div class="reveal-left">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-heading">
+            Refined Living,<br /><em>Reimagined</em>
+          </h2>
+          <div class="section-divider"></div>
+          <p>
+            Nestled in the heart of the city, LuxeStay was born from a singular
+            vision — to create a sanctuary where every detail whispers luxury.
+            From the hand-curated art adorning our walls to the hand-stitched
+            linens in each suite, we believe hospitality is an art form.
+          </p>
+          <p>
+            Our award-winning chefs craft each dish with ingredients sourced
+            from local artisan farms, weaving together the threads of regional
+            tradition and global inspiration into culinary experiences you won't
+            soon forget.
+          </p>
+          <div class="about-award">
+            <div class="award-item">
+              <span class="award-icon"><i class="fas fa-star"></i></span>
+              <div class="award-text">
+                <strong>Michelin Recommended</strong>Restaurant Excellence 2024
+              </div>
+            </div>
+            <div class="award-item">
+              <span class="award-icon"><i class="fas fa-trophy"></i></span>
+              <div class="award-text">
+                <strong>Forbes 5-Star</strong>Luxury Hotel Award
+              </div>
+            </div>
+            <div class="award-item">
+              <span class="award-icon"><i class="fas fa-leaf"></i></span>
+              <div class="award-text">
+                <strong>Green Certified</strong>Sustainable Hospitality
+              </div>
+            </div>
+          </div>
+          <br />
+          <button
+            class="btn-primary"
+            onclick="openModal('about-modal')"
+            style="
+              border: none;
+              cursor: pointer;
+              display: inline-block;
+              padding: 15px 36px;
+              font-size: 11px;
+              letter-spacing: 2.5px;
+              text-transform: uppercase;
+              font-family: &quot;Jost&quot;, sans-serif;
+              font-weight: 500;
+              background: var(--gold);
+              color: var(--dark);
+              transition: all 0.35s;
+            "
+          >
+            Learn More About Us
+          </button>
+        </div>
+        <div class="about-imgs reveal-right">
+          <img
+            class="about-img-main"
+            src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=800&q=80"
+            alt="Hotel Lobby"
+          />
+          <img
+            class="about-img-accent"
+            src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?auto=format&fit=crop&w=600&q=80"
+            alt="Hotel Bar"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ROOMS -->
+    <section class="rooms-section" id="rooms">
+      <div class="rooms-header reveal">
+        <div>
+          <span class="section-label" style="color: var(--gold)"
+            >Accommodations</span
+          >
+          <h2 class="section-heading" style="color: var(--white)">
+            Our Finest <em>Suites & Rooms</em>
+          </h2>
+        </div>
+        <a
+          href="#"
+          class="rooms-link"
+          onclick="
+            openModal('rooms-all-modal');
+            return false;
+          "
+          >View All Rooms →</a
+        >
+      </div>
+      <div class="rooms-grid">
+        <div class="room-card" onclick="openModal('room-deluxe')">
+          <img
+            class="room-img"
+            src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=80"
+            alt="Deluxe Room"
+          />
+          <div class="room-overlay"></div>
+          <div class="room-info">
+            <div class="room-badge">Garden View</div>
+            <div class="room-name">Deluxe Room</div>
+            <div class="room-price-tag">from <strong>$199</strong> / night</div>
+            <a class="room-cta"
+              >Explore Suite <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+        <div class="room-card" onclick="openModal('room-executive')">
+          <img
+            class="room-img"
+            src="https://images.unsplash.com/photo-1582582621959-48d27397dc69?auto=format&fit=crop&w=800&q=80"
+            alt="Executive Suite"
+          />
+          <div class="room-overlay"></div>
+          <div class="room-info">
+            <div class="room-badge">City View</div>
+            <div class="room-name">Executive Suite</div>
+            <div class="room-price-tag">from <strong>$299</strong> / night</div>
+            <a class="room-cta"
+              >Explore Suite <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+        <div class="room-card" onclick="openModal('room-presidential')">
+          <img
+            class="room-img"
+            src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=80"
+            alt="Presidential Suite"
+          />
+          <div class="room-overlay"></div>
+          <div class="room-info">
+            <div class="room-badge">Panoramic View</div>
+            <div class="room-name">Presidential Suite</div>
+            <div class="room-price-tag">from <strong>$499</strong> / night</div>
+            <a class="room-cta"
+              >Explore Suite <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DINING -->
+    <section class="dining-section" id="dining">
+      <div class="dining-intro">
+        <div class="reveal-left">
+          <span class="section-label">Culinary Arts</span>
+          <h2 class="section-heading">
+            A Journey<br /><em>Through Flavor</em>
+          </h2>
+          <div class="section-divider"></div>
+          <p
+            style="
+              font-size: 15px;
+              color: var(--text-light);
+              line-height: 1.9;
+              margin-bottom: 24px;
+            "
+          >
+            Our restaurants are stages where our chefs perform nightly — each
+            plate a composition of seasonal ingredients, technique, and passion.
+            From languid Sunday brunches to intimate candlelit dinners, every
+            meal is an occasion.
+          </p>
+          <button
+            class="btn-primary"
+            onclick="openModal('dining-modal')"
+            style="
+              border: none;
+              cursor: pointer;
+              display: inline-block;
+              padding: 15px 36px;
+              font-size: 11px;
+              letter-spacing: 2.5px;
+              text-transform: uppercase;
+              font-family: &quot;Jost&quot;, sans-serif;
+              font-weight: 500;
+              background: var(--gold);
+              color: var(--dark);
+              transition: all 0.35s;
+            "
+          >
+            Explore Dining
+          </button>
+        </div>
+        <div class="reveal-right">
+          <div class="dining-video-wrap">
+            <video
+              autoplay
+              muted
+              loop
+              playsinline
+              style="width: 100%; height: 100%; object-fit: cover"
+            >
+              <source
+                src="https://assets.mixkit.co/videos/34613/34613-720.mp4"
+                type="video/mp4"
+              />
+            </video>
+            <div
+              style="
+                position: absolute;
+                inset: 0;
+                background: rgba(0, 0, 0, 0.2);
+              "
+            ></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="menu-tabs">
+          <button class="menu-tab active" onclick="switchTab(this, 'starters')">
+            Starters
+          </button>
+          <button class="menu-tab" onclick="switchTab(this, 'mains')">
+            Main Course
+          </button>
+          <button class="menu-tab" onclick="switchTab(this, 'desserts')">
+            Desserts
+          </button>
+        </div>
+        <div class="menu-panel active" id="panel-starters">
+          <div class="menu-card" onclick="openModal('dish-1')">
+            <img
+              class="menu-card-img"
+              src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80"
+              alt="Mediterranean Salad"
+            />
+            <div class="menu-card-body">
+              <div class="menu-card-name">Mediterranean Salad</div>
+              <div class="menu-card-desc">
+                Fresh greens, olives, feta, heirloom tomatoes, sumac dressing
+              </div>
+              <div class="menu-card-price">$16</div>
+            </div>
+          </div>
+          <div class="menu-card" onclick="openModal('dish-2')">
+            <img
+              class="menu-card-img"
+              src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80"
+              alt="Soup"
+            />
+            <div class="menu-card-body">
+              <div class="menu-card-name">Lobster Bisque</div>
+              <div class="menu-card-desc">
+                Velvety bisque with cognac cream, chive oil, fresh crab
+              </div>
+              <div class="menu-card-price">$22</div>
+            </div>
+          </div>
+          <div class="menu-card" onclick="openModal('dish-3')">
+            <img
+              class="menu-card-img"
+              src="https://images.unsplash.com/photo-1572441713132-c542fc4fe282?auto=format&fit=crop&w=600&q=80"
+              alt="Bruschetta"
+            />
+            <div class="menu-card-body">
+              <div class="menu-card-name">Burrata & Heirloom</div>
+              <div class="menu-card-desc">
+                Creamy burrata, heirloom tomatoes, aged balsamic, basil oil
+              </div>
+              <div class="menu-card-price">$19</div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-panel" id="panel-mains">
+          <div class="menu-card" onclick="openModal('dish-4')">
+            <img
+              class="menu-card-img"
+              src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=600&q=80"
+              alt="Salmon"
+            />
+            <div class="menu-card-body">
+              <div class="menu-card-name">Grilled Atlantic Salmon</div>
+              <div class="menu-card-desc">
+                Roasted vegetables, herb butter, lemon foam, dill oil
+              </div>
+              <div class="menu-card-price">$28</div>
+            </div>
+          </div>
+          <div class="menu-card" onclick="openModal('dish-5')">
+            <img
+              class="menu-card-img"
+              src="https://images.unsplash.com/photo-1544025162-d76538715491?auto=format&fit=crop&w=600&q=80"
+              alt="Beef"
+            />
+            <div class="menu-card-body">
+              <div class="menu-card-name">Prime Beef Tenderloin</div>
+              <div class="menu-card-desc">
+                Truffle mashed potato, red wine jus, seasonal greens
+              </div>
+              <div class="menu-card-price">$38</div>
+            </div>
+          </div>
+          <div class="menu-card" onclick="openModal('dish-6')">
+            <img
+              class="menu-card-img"
+              src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=600&q=80"
+              alt="Pasta"
+            />
+            <div class="menu-card-body">
+              <div class="menu-card-name">Black Truffle Pasta</div>
+              <div class="menu-card-desc">
+                Handmade tagliatelle, wild mushrooms, black truffle, Parmigiano
+              </div>
+              <div class="menu-card-price">$24</div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-panel" id="panel-desserts">
+          <div class="menu-card" onclick="openModal('dish-7')">
+            <img
+              class="menu-card-img"
+              src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=600&q=80"
+              alt="Dessert"
+            />
+            <div class="menu-card-body">
+              <div class="menu-card-name">Valrhona Lava Cake</div>
+              <div class="menu-card-desc">
+                Warm 70% cacao fondant, vanilla bean ice cream, gold dust
+              </div>
+              <div class="menu-card-price">$16</div>
+            </div>
+          </div>
+          <div class="menu-card" onclick="openModal('dish-8')">
+            <img
+              class="menu-card-img"
+              src="https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?auto=format&fit=crop&w=600&q=80"
+              alt="Parfait"
+            />
+            <div class="menu-card-body">
+              <div class="menu-card-name">Crème Brûlée</div>
+              <div class="menu-card-desc">
+                Tahitian vanilla custard, caramelised crust, seasonal berries
+              </div>
+              <div class="menu-card-price">$14</div>
+            </div>
+          </div>
+          <div class="menu-card" onclick="openModal('dish-9')">
+            <img
+              class="menu-card-img"
+              src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=600&q=80"
+              alt="Tart"
+            />
+            <div class="menu-card-body">
+              <div class="menu-card-name">Raspberry Tarte</div>
+              <div class="menu-card-desc">
+                Buttery pastry shell, pastry cream, fresh raspberries, glaze
+              </div>
+              <div class="menu-card-price">$13</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIAL OFFERS -->
+    <section class="offers-section section" id="offers">
+      <div class="reveal">
+        <span class="section-label">Exclusive</span>
+        <h2 class="section-heading" style="color: var(--white)">
+          Special <em>Packages</em>
+        </h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="offers-grid reveal">
+        <div class="offer-card" onclick="openModal('offer-romance')">
+          <img
+            src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=800&q=80"
+            alt="Romance"
+          />
+          <div class="offer-card-overlay"></div>
+          <div class="offer-card-body">
+            <div class="offer-tag">Most Popular</div>
+            <div class="offer-name">Romantic Escape</div>
+            <div class="offer-price">from <strong>$299</strong>/night</div>
+            <div class="offer-btn-wrap">
+              <a class="offer-btn" href="#" onclick="return false;"
+                >View Package</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="offer-card" onclick="openModal('offer-business')">
+          <img
+            src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=600&q=80"
+            alt="Business"
+          />
+          <div class="offer-card-overlay"></div>
+          <div class="offer-card-body">
+            <div class="offer-tag">Corporate</div>
+            <div class="offer-name">Business Traveler</div>
+            <div class="offer-price">from <strong>$249</strong>/night</div>
+            <div class="offer-btn-wrap">
+              <a class="offer-btn" href="#" onclick="return false;"
+                >View Package</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="offer-card" onclick="openModal('offer-family')">
+          <img
+            src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80"
+            alt="Family"
+          />
+          <div class="offer-card-overlay"></div>
+          <div class="offer-card-body">
+            <div class="offer-tag">Family</div>
+            <div class="offer-name">Family Vacation</div>
+            <div class="offer-price">from <strong>$349</strong>/night</div>
+            <div class="offer-btn-wrap">
+              <a class="offer-btn" href="#" onclick="return false;"
+                >View Package</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="offer-card" onclick="openModal('offer-spa')">
+          <img
+            src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=80"
+            alt="Spa"
+          />
+          <div class="offer-card-overlay"></div>
+          <div class="offer-card-body">
+            <div class="offer-tag">Wellness</div>
+            <div class="offer-name">Spa Retreat</div>
+            <div class="offer-price">from <strong>$399</strong>/night</div>
+            <div class="offer-btn-wrap">
+              <a class="offer-btn" href="#" onclick="return false;"
+                >View Package</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="offer-card" onclick="openModal('offer-dining')">
+          <img
+            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80"
+            alt="Dining"
+          />
+          <div class="offer-card-overlay"></div>
+          <div class="offer-card-body">
+            <div class="offer-tag">Culinary</div>
+            <div class="offer-name">Chef's Table</div>
+            <div class="offer-price">from <strong>$179</strong>/session</div>
+            <div class="offer-btn-wrap">
+              <a class="offer-btn" href="#" onclick="return false;"
+                >View Package</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AMENITIES -->
+    <section class="amenities-section" id="amenities">
+      <div
+        class="reveal"
+        style="text-align: center; max-width: 600px; margin: 0 auto 0"
+      >
+        <span class="section-label">World Class</span>
+        <h2 class="section-heading">Hotel <em>Amenities</em></h2>
+        <div class="section-divider" style="margin: 20px auto 10px"></div>
+      </div>
+      <div class="amenities-grid reveal">
+        <div class="amenity-item" onclick="openModal('amenity-spa')">
+          <img
+            src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=80"
+            alt="Spa"
+          />
+          <div class="amenity-overlay"></div>
+          <div class="amenity-content">
+            <div class="amenity-icon"><i class="fas fa-spa"></i></div>
+            <div class="amenity-name">Luxury Spa</div>
+            <div class="amenity-desc">
+              Full-service spa with 14 treatment rooms, steam & sauna
+            </div>
+          </div>
+        </div>
+        <div class="amenity-item" onclick="openModal('amenity-pool')">
+          <img
+            src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=600&q=80"
+            alt="Pool"
+          />
+          <div class="amenity-overlay"></div>
+          <div class="amenity-content">
+            <div class="amenity-icon"><i class="fas fa-swimming-pool"></i></div>
+            <div class="amenity-name">Infinity Pool</div>
+            <div class="amenity-desc">
+              Rooftop heated infinity pool with panoramic city views
+            </div>
+          </div>
+        </div>
+        <div class="amenity-item" onclick="openModal('amenity-gym')">
+          <img
+            src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80"
+            alt="Gym"
+          />
+          <div class="amenity-overlay"></div>
+          <div class="amenity-content">
+            <div class="amenity-icon"><i class="fas fa-dumbbell"></i></div>
+            <div class="amenity-name">Fitness Center</div>
+            <div class="amenity-desc">
+              State-of-the-art 24/7 gym with personal trainers available
+            </div>
+          </div>
+        </div>
+        <div class="amenity-item" onclick="openModal('amenity-bar')">
+          <img
+            src="https://images.unsplash.com/photo-1572116469696-31de0f17cc34?auto=format&fit=crop&w=600&q=80"
+            alt="Bar"
+          />
+          <div class="amenity-overlay"></div>
+          <div class="amenity-content">
+            <div class="amenity-icon">
+              <i class="fas fa-wine-glass-alt"></i>
+            </div>
+            <div class="amenity-name">Sky Bar</div>
+            <div class="amenity-desc">
+              Rooftop bar with craft cocktails and 360° city panorama
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials-section" id="reviews">
+      <div class="reveal">
+        <span class="section-label">Guest Stories</span>
+        <h2 class="section-heading" style="color: var(--white)">
+          What Our Guests <em>Say</em>
+        </h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="testimonials-track reveal">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "The experience surpassed every expectation. From the moment we
+            arrived, the attentiveness of the staff was unlike anything I've
+            encountered. The Presidential Suite was breathtaking."
+          </p>
+          <div class="testimonial-author">
+            <img
+              class="testimonial-avatar"
+              src="https://i.pravatar.cc/150?img=5"
+              alt="Emily Johnson"
+            />
+            <div class="author-info">
+              <strong>Emily Johnson</strong><span>New York, USA</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "The tasting menu at Lumine was a revelation. Seven courses of pure
+            artistry. The sommelier's wine pairing was impeccable — we talked
+            about it for weeks after returning home."
+          </p>
+          <div class="testimonial-author">
+            <img
+              class="testimonial-avatar"
+              src="https://i.pravatar.cc/150?img=11"
+              alt="Michael Thompson"
+            />
+            <div class="author-info">
+              <strong>Michael Thompson</strong><span>London, UK</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "As a frequent business traveler, I've stayed in countless 5-star
+            properties. LuxeStay is in a category of its own. The workspace
+            setup in the Executive Suite is genuinely world-class."
+          </p>
+          <div class="testimonial-author">
+            <img
+              class="testimonial-avatar"
+              src="https://i.pravatar.cc/150?img=33"
+              alt="Robert Chen"
+            />
+            <div class="author-info">
+              <strong>Robert Chen</strong><span>Singapore</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section" id="gallery">
+      <div
+        class="reveal"
+        style="text-align: center; max-width: 600px; margin: 0 auto 0"
+      >
+        <span class="section-label">Our World</span>
+        <h2 class="section-heading">A Visual <em>Journey</em></h2>
+        <div class="section-divider" style="margin: 20px auto 10px"></div>
+      </div>
+      <div class="gallery-masonry reveal">
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80"
+            alt="Hotel Pool"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=600&q=80"
+            alt="Lobby"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80"
+            alt="Restaurant"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=600&q=80"
+            alt="Room"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?auto=format&fit=crop&w=600&q=80"
+            alt="Bar"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80"
+            alt="Spa"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80"
+            alt="Fine Dining"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=600&q=80"
+            alt="Room View"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=600&q=80"
+            alt="Bedroom"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="booking-section" id="booking">
+      <div class="booking-bg">
+        <img
+          src="https://images.unsplash.com/photo-1582582621959-48d27397dc69?auto=format&fit=crop&w=1600&q=80"
+          alt="Booking"
+        />
+      </div>
+      <div class="booking-content">
+        <div class="booking-left reveal-left">
+          <span class="section-label">Reserve</span>
+          <h2 class="section-heading">
+            Begin Your <em>LuxeStay</em><br />Experience
+          </h2>
+          <div class="section-divider"></div>
+          <p>
+            Every great stay begins with a reservation. Our concierge team is
+            available 24/7 to curate the perfect experience for you — whether
+            it's a surprise anniversary setup, restaurant reservations, or
+            private transfers.
+          </p>
+          <br />
+          <p style="font-size: 13px; color: rgba(255, 255, 255, 0.3)">
+            <i
+              class="fas fa-phone"
+              style="color: var(--gold); margin-right: 8px"
+            ></i
+            >+1 (123) 456-7890
+          </p>
+          <p
+            style="
+              font-size: 13px;
+              color: rgba(255, 255, 255, 0.3);
+              margin-top: 8px;
+            "
+          >
+            <i
+              class="fas fa-envelope"
+              style="color: var(--gold); margin-right: 8px"
+            ></i
+            ><a
+              href="#"
+              class="__cf_email__"
+              data-cfemail="f785928492858196839e989984b79b828f928483968ed994989a"
+              >info@luxestay.com</a
+            >
+          </p>
+        </div>
+        <div class="reveal-right">
+          <div class="booking-form-wrap">
+            <div class="booking-form-title">Check Availability</div>
+            <div class="form-row">
+              <div class="form-field">
+                <label>Check-In</label><input type="date" id="checkin" />
+              </div>
+              <div class="form-field">
+                <label>Check-Out</label><input type="date" id="checkout" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label>Guests</label>
+                <select id="guests">
+                  <option>1 Guest</option>
+                  <option>2 Guests</option>
+                  <option>3 Guests</option>
+                  <option>4+ Guests</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label>Room Type</label>
+                <select id="room-type">
+                  <option>Deluxe Room</option>
+                  <option>Executive Suite</option>
+                  <option>Presidential Suite</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-field">
+              <label>Full Name</label
+              ><input type="text" placeholder="Your full name" />
+            </div>
+            <div class="form-field">
+              <label>Email</label
+              ><input type="email" placeholder="your@email.com" />
+            </div>
+            <button class="btn-book" onclick="submitBooking()">
+              Check Availability →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo-text">LuxeStay</div>
+          <span class="logo-sub">Hotel & Cuisine</span>
+          <p>
+            A sanctuary of luxury and culinary excellence in the heart of the
+            city. Every visit is a story worth telling.
+          </p>
+          <div class="social-row">
+            <a class="social-btn" href="#"><i class="fab fa-instagram"></i></a>
+            <a class="social-btn" href="#"><i class="fab fa-facebook-f"></i></a>
+            <a class="social-btn" href="#"><i class="fab fa-twitter"></i></a>
+            <a class="social-btn" href="#"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#rooms">Rooms & Suites</a></li>
+            <li><a href="#dining">Dining</a></li>
+            <li><a href="#offers">Offers</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#booking">Book Now</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Luxury Spa</a></li>
+            <li><a href="#">Private Events</a></li>
+            <li><a href="#">Business Center</a></li>
+            <li><a href="#">Concierge</a></li>
+            <li><a href="#">Airport Transfer</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p>123 Luxury Avenue<br />Metropolis, CA 90210</p>
+          <br />
+          <p>+1 (123) 456-7890</p>
+          <p>info@luxestay.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          © 2026 LuxeStay Hotel & Cuisine. All rights reserved. ·
+          <a href="#">Siddhesh-MayekarLab</a>
+        </p>
+        <p><a href="#">Privacy Policy</a> · <a href="#">Terms of Use</a></p>
+      </div>
+    </footer>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast"></div>
+
+    <!-- ============ MODALS ============ -->
+
+    <!-- About Modal -->
+    <div
+      class="modal-overlay"
+      id="modal-about-modal"
+      onclick="closeOnOutside(event, this)"
+    >
+      <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('about-modal')">
+          <i class="fas fa-times"></i>
+        </button>
+        <img
+          class="modal-hero-img"
+          src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=900&q=80"
+          alt="About"
+        />
+        <div class="modal-body">
+          <span class="modal-badge">Our Legacy</span>
+          <h2 class="modal-title">LuxeStay: Our Story</h2>
+          <div class="modal-divider"></div>
+          <p class="modal-desc">
+            Founded in 2012, LuxeStay was conceived as a response to what its
+            founder called "the luxury deficit" — a world of five-star hotels
+            that had forgotten what hospitality truly meant. We set out to build
+            a hotel where every touchpoint — from the thread count of our sheets
+            to the provenance of our olive oil — was considered with obsessive
+            care.
+          </p>
+          <p class="modal-desc">
+            Over a decade later, LuxeStay has grown into a landmark of its city,
+            earning a Michelin recommendation, Forbes 5-Star status, and — most
+            importantly — the loyalty of guests who return year after year,
+            decade after decade.
+          </p>
+          <div class="modal-features">
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>247 beautifully designed rooms &
+              suites
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>3 restaurants, 2 bars, 1 rooftop
+              lounge
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>14-room luxury spa & wellness center
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Rooftop infinity pool with city views
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>24/7 butler and concierge service
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Green-certified sustainable operations
+            </div>
+          </div>
+          <a
+            href="#booking"
+            class="modal-cta"
+            onclick="closeModal('about-modal')"
+            >Plan Your Visit</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Deluxe Room Modal -->
+    <div
+      class="modal-overlay"
+      id="modal-room-deluxe"
+      onclick="closeOnOutside(event, this)"
+    >
+      <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('room-deluxe')">
+          <i class="fas fa-times"></i>
+        </button>
+        <img
+          class="modal-hero-img"
+          src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=80"
+          alt="Deluxe Room"
+        />
+        <div class="modal-body">
+          <span class="modal-badge">Garden View · 38 sqm</span>
+          <h2 class="modal-title">Deluxe Room</h2>
+          <div class="modal-price">from <strong>$199</strong> per night</div>
+          <div class="modal-divider"></div>
+          <p class="modal-desc">
+            Our Deluxe Rooms set the benchmark for refined comfort. Each room is
+            a carefully curated space of 38 square metres, bathed in natural
+            light from floor-to-ceiling windows overlooking our manicured garden
+            courtyard. The palette is warm — rich walnut, ivory linen, and
+            accents of brushed brass — creating an atmosphere of timeless
+            sophistication.
+          </p>
+          <p class="modal-desc">
+            The king-sized bed is dressed in 800-thread-count Egyptian cotton,
+            and the marble ensuite features a deep soaking tub and a walk-in
+            rain shower with Acqua di Parma amenities.
+          </p>
+          <div class="modal-features">
+            <div class="modal-feature">
+              <i class="fas fa-bed"></i>King or Twin bed options
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-bath"></i>Marble ensuite with soaking tub
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-wifi"></i>High-speed complimentary WiFi
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-tv"></i>65" 4K Smart TV
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-cocktail"></i>Stocked minibar & Nespresso
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-concierge-bell"></i>24/7 room service
+            </div>
+          </div>
+          <div class="modal-gallery">
+            <img
+              src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=400&q=80"
+              alt=""
+            />
+            <img
+              src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=400&q=80"
+              alt=""
+            />
+            <img
+              src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=400&q=80"
+              alt=""
+            />
+          </div>
+          <a
+            href="#booking"
+            class="modal-cta"
+            onclick="closeModal('room-deluxe')"
+            >Book This Room</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Executive Suite Modal -->
+    <div
+      class="modal-overlay"
+      id="modal-room-executive"
+      onclick="closeOnOutside(event, this)"
+    >
+      <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('room-executive')">
+          <i class="fas fa-times"></i>
+        </button>
+        <img
+          class="modal-hero-img"
+          src="https://images.unsplash.com/photo-1582582621959-48d27397dc69?auto=format&fit=crop&w=900&q=80"
+          alt="Executive Suite"
+        />
+        <div class="modal-body">
+          <span class="modal-badge">City View · 64 sqm</span>
+          <h2 class="modal-title">Executive Suite</h2>
+          <div class="modal-price">from <strong>$299</strong> per night</div>
+          <div class="modal-divider"></div>
+          <p class="modal-desc">
+            The Executive Suite is a statement in effortless luxury — 64 square
+            metres of thoughtfully separated living and sleeping space, designed
+            for the discerning traveller who refuses to compromise on comfort or
+            productivity.
+          </p>
+          <p class="modal-desc">
+            Floor-to-ceiling windows frame a breathtaking panorama of the city
+            skyline. The separate lounge features a bespoke writing desk,
+            premium sound system, and a curated bar cart stocked with
+            hand-selected spirits. The master bathroom is a sanctuary unto
+            itself — book-matched marble, a double vanity, and an oversized rain
+            shower overlooking the city.
+          </p>
+          <div class="modal-features">
+            <div class="modal-feature">
+              <i class="fas fa-bed"></i>Super king bed with custom headboard
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-couch"></i>Separate living & working lounge
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-bath"></i>Double vanity marble bathroom
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-glass-cheers"></i>Curated premium minibar
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-coffee"></i>Nespresso & Illy coffee station
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-shuttle-van"></i>Daily airport transfer included
+            </div>
+          </div>
+          <div class="modal-gallery">
+            <img
+              src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=400&q=80"
+              alt=""
+            />
+            <img
+              src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=400&q=80"
+              alt=""
+            />
+            <img
+              src="https://images.unsplash.com/photo-1631049552057-403cdb8f0658?auto=format&fit=crop&w=400&q=80"
+              alt=""
+            />
+          </div>
+          <a
+            href="#booking"
+            class="modal-cta"
+            onclick="closeModal('room-executive')"
+            >Book This Suite</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Presidential Suite Modal -->
+    <div
+      class="modal-overlay"
+      id="modal-room-presidential"
+      onclick="closeOnOutside(event, this)"
+    >
+      <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('room-presidential')">
+          <i class="fas fa-times"></i>
+        </button>
+        <img
+          class="modal-hero-img"
+          src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=900&q=80"
+          alt="Presidential Suite"
+        />
+        <div class="modal-body">
+          <span class="modal-badge">Panoramic View · 140 sqm</span>
+          <h2 class="modal-title">Presidential Suite</h2>
+          <div class="modal-price">from <strong>$499</strong> per night</div>
+          <div class="modal-divider"></div>
+          <p class="modal-desc">
+            The Presidential Suite occupies the entire top floor of LuxeStay —
+            140 square metres of uncompromising grandeur. Every element has been
+            designed in collaboration with award-winning interior architects,
+            resulting in a space that is simultaneously awe-inspiring and deeply
+            personal.
+          </p>
+          <p class="modal-desc">
+            A private dining room seats eight. The master bedroom houses a
+            bespoke four-poster bed. A private terrace with a plunge pool looks
+            out over the city in every direction. Your dedicated butler is
+            available around the clock to anticipate every need before it
+            arises.
+          </p>
+          <div class="modal-features">
+            <div class="modal-feature">
+              <i class="fas fa-bed"></i>Bespoke four-poster king bed
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-utensils"></i>Private dining room (seats 8)
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-swimming-pool"></i>Private terrace with plunge
+              pool
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-user-tie"></i>Dedicated 24/7 butler service
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-car"></i>Rolls Royce airport transfer
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-spa"></i>In-suite spa treatments available
+            </div>
+          </div>
+          <div class="modal-gallery">
+            <img
+              src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=400&q=80"
+              alt=""
+            />
+            <img
+              src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=400&q=80"
+              alt=""
+            />
+            <img
+              src="https://images.unsplash.com/photo-1444201983204-c43cbd584d93?auto=format&fit=crop&w=400&q=80"
+              alt=""
+            />
+          </div>
+          <a
+            href="#booking"
+            class="modal-cta"
+            onclick="closeModal('room-presidential')"
+            >Reserve the Presidential Suite</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Dining Modal -->
+    <div
+      class="modal-overlay"
+      id="modal-dining-modal"
+      onclick="closeOnOutside(event, this)"
+    >
+      <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('dining-modal')">
+          <i class="fas fa-times"></i>
+        </button>
+        <img
+          class="modal-hero-img"
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80"
+          alt="Dining"
+        />
+        <div class="modal-body">
+          <span class="modal-badge">Culinary Excellence</span>
+          <h2 class="modal-title">Our Restaurants</h2>
+          <div class="modal-divider"></div>
+          <p class="modal-desc">
+            <strong>Lumine</strong> — Our flagship fine dining restaurant,
+            Lumine (French for "light") is helmed by Executive Chef Marco
+            Fontaine. With a Michelin recommendation and a seven-course tasting
+            menu that changes seasonally, Lumine is considered one of the city's
+            finest dining experiences. Reservations essential.
+          </p>
+          <p class="modal-desc">
+            <strong>The Courtyard</strong> — A relaxed all-day dining space
+            opening onto our garden courtyard. The Courtyard serves an acclaimed
+            breakfast buffet, lazy weekend brunches, and a seasonally rotating
+            lunch menu. Perfect for families and casual gatherings.
+          </p>
+          <p class="modal-desc">
+            <strong>Sky Bar & Rooftop Lounge</strong> — As the sun sets, make
+            your way to our rooftop for craft cocktails, a curated natural wine
+            list, and small plates by our pastry chef. The views are unrivalled.
+          </p>
+          <div class="modal-features">
+            <div class="modal-feature">
+              <i class="fas fa-clock"></i>Lumine: Dinner 6pm – 10pm
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-clock"></i>Courtyard: 7am – 11pm daily
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-clock"></i>Sky Bar: 4pm – 1am daily
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-leaf"></i>Farm-to-table seasonal menus
+            </div>
+          </div>
+          <a
+            href="#dining"
+            class="modal-cta"
+            onclick="closeModal('dining-modal')"
+            >View Full Menu</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Offer: Romance -->
+    <div
+      class="modal-overlay"
+      id="modal-offer-romance"
+      onclick="closeOnOutside(event, this)"
+    >
+      <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('offer-romance')">
+          <i class="fas fa-times"></i>
+        </button>
+        <img
+          class="modal-hero-img"
+          src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=900&q=80"
+          alt="Romance"
+        />
+        <div class="modal-body">
+          <span class="modal-badge">Special Package · Most Popular</span>
+          <h2 class="modal-title">Romantic Escape</h2>
+          <div class="modal-price">from <strong>$299</strong> per night</div>
+          <div class="modal-divider"></div>
+          <p class="modal-desc">
+            Let us orchestrate the perfect romantic getaway. This package
+            transforms your stay into an unforgettable story — a room dressed
+            with rose petals and champagne on arrival, a private candlelit
+            dinner at Lumine, and a couples' spa treatment to begin each morning
+            in perfect harmony.
+          </p>
+          <div class="modal-features">
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Champagne & roses on arrival
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Private candlelit dinner for two
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>90-min couples' spa treatment
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Late checkout (2pm)
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Breakfast in bed each morning
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Complimentary room upgrade
+            </div>
+          </div>
+          <a
+            href="#booking"
+            class="modal-cta"
+            onclick="closeModal('offer-romance')"
+            >Book This Package</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Offer: Business -->
+    <div
+      class="modal-overlay"
+      id="modal-offer-business"
+      onclick="closeOnOutside(event, this)"
+    >
+      <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('offer-business')">
+          <i class="fas fa-times"></i>
+        </button>
+        <img
+          class="modal-hero-img"
+          src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=900&q=80"
+          alt="Business"
+        />
+        <div class="modal-body">
+          <span class="modal-badge">Corporate Package</span>
+          <h2 class="modal-title">Business Traveler</h2>
+          <div class="modal-price">from <strong>$249</strong> per night</div>
+          <div class="modal-divider"></div>
+          <p class="modal-desc">
+            Engineered for performance. Our Business Traveler package equips the
+            modern executive with everything needed to work at the highest level
+            — a premium workspace suite, seamless connectivity, and a support
+            team dedicated to ensuring your stay is effortless from first to
+            last minute.
+          </p>
+          <div class="modal-features">
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Executive Suite with dedicated
+              workspace
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Airport transfer (both ways)
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Access to private boardroom
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Daily pressing of 3 garments
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Express breakfast service
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Business centre & printing
+            </div>
+          </div>
+          <a
+            href="#booking"
+            class="modal-cta"
+            onclick="closeModal('offer-business')"
+            >Book This Package</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Offer: Family -->
+    <div
+      class="modal-overlay"
+      id="modal-offer-family"
+      onclick="closeOnOutside(event, this)"
+    >
+      <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('offer-family')">
+          <i class="fas fa-times"></i>
+        </button>
+        <img
+          class="modal-hero-img"
+          src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80"
+          alt="Family"
+        />
+        <div class="modal-body">
+          <span class="modal-badge">Family Package</span>
+          <h2 class="modal-title">Family Vacation</h2>
+          <div class="modal-price">from <strong>$349</strong> per night</div>
+          <div class="modal-divider"></div>
+          <p class="modal-desc">
+            Create memories that last a lifetime. Our Family Vacation package
+            provides connecting rooms, a curated children's welcome kit, daily
+            kids' club activities, and family dining experiences at The
+            Courtyard — all while parents enjoy the resort's finest amenities
+            undisturbed.
+          </p>
+          <div class="modal-features">
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Connecting rooms (family of 4)
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Daily kids' club (ages 4–12)
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Children's welcome amenities
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Family pool access
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Daily breakfast included
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>1 complimentary babysitting night
+            </div>
+          </div>
+          <a
+            href="#booking"
+            class="modal-cta"
+            onclick="closeModal('offer-family')"
+            >Book This Package</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Offer: Spa -->
+    <div
+      class="modal-overlay"
+      id="modal-offer-spa"
+      onclick="closeOnOutside(event, this)"
+    >
+      <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('offer-spa')">
+          <i class="fas fa-times"></i>
+        </button>
+        <img
+          class="modal-hero-img"
+          src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=80"
+          alt="Spa"
+        />
+        <div class="modal-body">
+          <span class="modal-badge">Wellness Package</span>
+          <h2 class="modal-title">Spa Retreat</h2>
+          <div class="modal-price">from <strong>$399</strong> per night</div>
+          <div class="modal-divider"></div>
+          <p class="modal-desc">
+            Surrender entirely to restoration. Our Spa Retreat package is a
+            carefully choreographed journey through the LuxeStay Wellness Centre
+            — guided breathwork at sunrise, daily bespoke treatments, nourishing
+            spa cuisine, and meditative evenings in our private thermal pool.
+          </p>
+          <div class="modal-features">
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Daily 60-min signature treatment
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Unlimited spa & thermal access
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Morning yoga & breathwork
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Spa nutrition breakfast
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Personalised wellness plan
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Take-home product gift bag
+            </div>
+          </div>
+          <a href="#booking" class="modal-cta" onclick="closeModal('offer-spa')"
+            >Book This Package</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Offer: Chef's Table -->
+    <div
+      class="modal-overlay"
+      id="modal-offer-dining"
+      onclick="closeOnOutside(event, this)"
+    >
+      <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('offer-dining')">
+          <i class="fas fa-times"></i>
+        </button>
+        <img
+          class="modal-hero-img"
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80"
+          alt="Chef's Table"
+        />
+        <div class="modal-body">
+          <span class="modal-badge">Culinary Package</span>
+          <h2 class="modal-title">Chef's Table Experience</h2>
+          <div class="modal-price">from <strong>$179</strong> per session</div>
+          <div class="modal-divider"></div>
+          <p class="modal-desc">
+            An intimate evening at the chef's table in Lumine's open kitchen —
+            seats for six guests only, positioned directly in the heart of the
+            action. Executive Chef Marco Fontaine leads each session personally,
+            serving twelve micro-courses with live commentary and the stories
+            behind each ingredient.
+          </p>
+          <div class="modal-features">
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>12-course micro-tasting menu
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Exclusive open kitchen access
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Sommelier wine pairing
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Personalised menu keepsake
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Kitchen tour with Chef Marco
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Maximum 6 guests per session
+            </div>
+          </div>
+          <a
+            href="#booking"
+            class="modal-cta"
+            onclick="closeModal('offer-dining')"
+            >Reserve a Seat</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Amenity: Spa -->
+    <div
+      class="modal-overlay"
+      id="modal-amenity-spa"
+      onclick="closeOnOutside(event, this)"
+    >
+      <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('amenity-spa')">
+          <i class="fas fa-times"></i>
+        </button>
+        <img
+          class="modal-hero-img"
+          src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=80"
+          alt="Spa"
+        />
+        <div class="modal-body">
+          <span class="modal-badge">Wellness</span>
+          <h2 class="modal-title">Luxury Spa & Wellness</h2>
+          <div class="modal-divider"></div>
+          <p class="modal-desc">
+            Spread across 1,200 square metres, the LuxeStay Spa is a complete
+            wellness destination. Fourteen private treatment rooms, a Himalayan
+            salt steam room, a Finnish sauna, an ice plunge pool, and a
+            meditative thermal pool form the backbone of an experience that
+            draws guests from across the city.
+          </p>
+          <div class="modal-features">
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>14 private treatment rooms
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Himalayan salt steam room
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Finnish sauna & ice plunge
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Meditative thermal pool
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Elemis & La Mer treatments
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Open daily 7am – 9pm
+            </div>
+          </div>
+          <a
+            href="#booking"
+            class="modal-cta"
+            onclick="closeModal('amenity-spa')"
+            >Book a Treatment</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Amenity: Pool -->
+    <div
+      class="modal-overlay"
+      id="modal-amenity-pool"
+      onclick="closeOnOutside(event, this)"
+    >
+      <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('amenity-pool')">
+          <i class="fas fa-times"></i>
+        </button>
+        <img
+          class="modal-hero-img"
+          src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=900&q=80"
+          alt="Pool"
+        />
+        <div class="modal-body">
+          <span class="modal-badge">Rooftop</span>
+          <h2 class="modal-title">Infinity Pool</h2>
+          <div class="modal-divider"></div>
+          <p class="modal-desc">
+            Perched atop the 22nd floor, our heated infinity pool appears to
+            merge seamlessly with the city skyline. Open year-round, the pool
+            deck is a social destination in its own right — swim at sunrise
+            before the city wakes, or linger over golden-hour cocktails from the
+            adjacent pool bar.
+          </p>
+          <div class="modal-features">
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>22nd floor city panorama
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Heated year-round (28°C)
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Adjacent pool bar
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Private cabanas available
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Open daily 7am – 10pm
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Complimentary for hotel guests
+            </div>
+          </div>
+          <a
+            href="#booking"
+            class="modal-cta"
+            onclick="closeModal('amenity-pool')"
+            >Book a Room</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Amenity: Gym -->
+    <div
+      class="modal-overlay"
+      id="modal-amenity-gym"
+      onclick="closeOnOutside(event, this)"
+    >
+      <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('amenity-gym')">
+          <i class="fas fa-times"></i>
+        </button>
+        <img
+          class="modal-hero-img"
+          src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=80"
+          alt="Gym"
+        />
+        <div class="modal-body">
+          <span class="modal-badge">Fitness</span>
+          <h2 class="modal-title">Fitness Center</h2>
+          <div class="modal-divider"></div>
+          <p class="modal-desc">
+            The LuxeStay Fitness Centre is equipped with the latest Technogym
+            equipment and offers a full programme of group classes led by
+            certified instructors. Personal training sessions with our resident
+            trainers can be booked 24 hours in advance — or on the morning of,
+            subject to availability.
+          </p>
+          <div class="modal-features">
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Technogym equipment throughout
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Open 24/7
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Daily group classes
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Personal trainers available
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Recovery studio & stretching area
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Complimentary for hotel guests
+            </div>
+          </div>
+          <a
+            href="#booking"
+            class="modal-cta"
+            onclick="closeModal('amenity-gym')"
+            >Book a Room</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Amenity: Bar -->
+    <div
+      class="modal-overlay"
+      id="modal-amenity-bar"
+      onclick="closeOnOutside(event, this)"
+    >
+      <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('amenity-bar')">
+          <i class="fas fa-times"></i>
+        </button>
+        <img
+          class="modal-hero-img"
+          src="https://images.unsplash.com/photo-1572116469696-31de0f17cc34?auto=format&fit=crop&w=900&q=80"
+          alt="Sky Bar"
+        />
+        <div class="modal-body">
+          <span class="modal-badge">Rooftop · Level 22</span>
+          <h2 class="modal-title">Sky Bar</h2>
+          <div class="modal-divider"></div>
+          <p class="modal-desc">
+            When the city lights begin to shimmer and the sky turns amber and
+            violet, there's no finer vantage point than LuxeStay's Sky Bar. Our
+            head mixologist crafts cocktails that are works of art — balanced,
+            complex, and designed to be savoured slowly against a backdrop of
+            360-degree panoramic splendour.
+          </p>
+          <div class="modal-features">
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>360° rooftop views
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Signature craft cocktail menu
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Curated natural wine list
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Small plates by pastry chef
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Open daily 4pm – 1am
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-check"></i>Live DJ Friday & Saturday
+            </div>
+          </div>
+          <a
+            href="#booking"
+            class="modal-cta"
+            onclick="closeModal('amenity-bar')"
+            >Make a Reservation</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Generic Dish Modals -->
+    <div
+      class="modal-overlay"
+      id="modal-dish-1"
+      onclick="closeOnOutside(event, this)"
+    >
+      <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('dish-1')">
+          <i class="fas fa-times"></i>
+        </button>
+        <img
+          class="modal-hero-img"
+          src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80"
+          alt="Mediterranean Salad"
+        />
+        <div class="modal-body">
+          <span class="modal-badge">Starters · Vegetarian</span>
+          <h2 class="modal-title">Mediterranean Salad</h2>
+          <div class="modal-price"><strong>$16</strong></div>
+          <div class="modal-divider"></div>
+          <p class="modal-desc">
+            A celebration of the Mediterranean pantry — heirloom tomatoes,
+            Kalamata olives, barrel-aged feta, Persian cucumber, shaved red
+            onion, and fresh herbs, bound together with our sumac-honey
+            vinaigrette and finished with a drizzle of cold-pressed Cretan olive
+            oil. Light, vibrant, and deeply satisfying.
+          </p>
+          <div class="modal-features">
+            <div class="modal-feature">
+              <i class="fas fa-leaf"></i>Vegetarian & Gluten-Free
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-farm"></i>Local artisan feta
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-clock"></i>Prepared to order
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-fire"></i>Calories: ~320 kcal
+            </div>
+          </div>
+          <a href="#dining" class="modal-cta" onclick="closeModal('dish-1')"
+            >View Full Menu</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Rooms All Overview Modal -->
+    <div
+      class="modal-overlay"
+      id="modal-rooms-all-modal"
+      onclick="closeOnOutside(event, this)"
+    >
+      <div class="modal-box">
+        <button class="modal-close" onclick="closeModal('rooms-all-modal')">
+          <i class="fas fa-times"></i>
+        </button>
+        <img
+          class="modal-hero-img"
+          src="https://images.unsplash.com/photo-1582582621959-48d27397dc69?auto=format&fit=crop&w=900&q=80"
+          alt="Rooms"
+        />
+        <div class="modal-body">
+          <span class="modal-badge">Accommodations</span>
+          <h2 class="modal-title">All Rooms & Suites</h2>
+          <div class="modal-divider"></div>
+          <p class="modal-desc">
+            LuxeStay offers 247 meticulously designed rooms and suites across
+            six distinct categories. From our thoughtfully appointed Deluxe
+            Rooms to the 140-square-metre Presidential Suite, each space is a
+            unique expression of our commitment to refined living.
+          </p>
+          <div class="modal-features">
+            <div class="modal-feature">
+              <i class="fas fa-bed"></i>Deluxe Room — from $199/night
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-bed"></i>Superior Room — from $229/night
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-bed"></i>Junior Suite — from $269/night
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-bed"></i>Executive Suite — from $299/night
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-bed"></i>Penthouse Suite — from $420/night
+            </div>
+            <div class="modal-feature">
+              <i class="fas fa-bed"></i>Presidential Suite — from $499/night
+            </div>
+          </div>
+          <a
+            href="#booking"
+            class="modal-cta"
+            onclick="closeModal('rooms-all-modal')"
+            >Check Availability</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <script
+      data-cfasync="false"
+      src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>
